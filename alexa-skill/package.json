@@ -1,0 +1,11 @@
+{
+  "name": "outlook-meeting-reminder-skill",
+  "version": "1.0.0",
+  "description": "Alexa skill Lambda that creates reminders from Outlook calendar events",
+  "main": "index.js",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.86.0",
+    "ask-sdk": "^2.14.0"
+  }
+}

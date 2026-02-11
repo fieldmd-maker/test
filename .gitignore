@@ -1,0 +1,5 @@
+node_modules/
+.env
+alexa-skill/node_modules/
+alexa-skill.zip
+*.log

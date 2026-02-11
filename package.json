@@ -1,0 +1,21 @@
+{
+  "name": "outlook-alexa-meeting-reminders",
+  "version": "1.0.0",
+  "description": "Automatically sets Alexa Echo Show reminders 5 minutes before Outlook calendar meetings",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy-skill": "cd alexa-skill && npm install && zip -r ../alexa-skill.zip .",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.6.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
