@@ -3,3 +3,9 @@ node_modules/
 alexa-skill/node_modules/
 alexa-skill.zip
 *.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
